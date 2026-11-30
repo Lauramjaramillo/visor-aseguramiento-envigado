@@ -37,6 +37,7 @@ ENLACES_EXTERNOS = {
         {"nombre": "Consulta RUI", "url": "https://ventanillasocial.dnp.gov.co/", "desc": "Clasificación poblacional basada en la estimación de ingresos (reemplaza al Sisbén IV)."},
         {"nombre": "BDUA - Regímenes de Excepción", "url": "https://aplicaciones.adres.gov.co/BDUA_Internet/Pages/ConsultarAfiliadoWebBDEX.aspx?pag=4099", "desc": "Validación de afiliados en regímenes especiales y exceptuados."},
         {"nombre": "Mi Seguridad Social", "url": "https://miseguridadsocial.gov.co/", "desc": "Gestión centralizada de afiliaciones y reporte de novedades."},
+        {"nombre": "DNP - Mi Seguridad Social (Consulta Masiva)", "url": "https://vsentidades.dnp.gov.co/Home/AutenticarEntidad", "desc": "Consultas masivas de afiliación para entidades autenticadas."},
         {"nombre": "Savia Salud - Certificados", "url": "https://www.saviasaludeps.com/sitioweb/tramites-en-linea/certificado-de-afiliacion", "desc": "Certificados de afiliación a SAVIA SALUD EPS."}
     ],
     "Auditoría y Gestión de Novedades": [
@@ -44,7 +45,8 @@ ENLACES_EXTERNOS = {
         {"nombre": "Procuraduría - Antecedentes", "url": "https://www.procuraduria.gov.co/Pages/Consulta-de-Antecedentes.aspx", "desc": "Certificación de antecedentes disciplinarios vigentes."},
         {"nombre": "Defunciones Registraduría", "url": "https://defunciones.registraduria.gov.co/", "desc": "Verificación de novedades por fallecimiento mediante documento."},
         {"nombre": "Certificados Registraduría (BDUA)", "url": "https://consultasrc.registraduria.gov.co:28080/ProyectoSCCRC/", "desc": "Consulta de registros civiles y bases de datos de nacimiento."},
-        {"nombre": "INPEC - Población Privada de la Libertad", "url": "https://www.inpec.gov.co/registro-de-la-poblacion-privada-de-la-libertad", "desc": "Consulta de registros oficiales de personas privadas de la libertad."}
+        {"nombre": "INPEC - Consulta de Población Privada de la Libertad", "url": "https://mat.inpec.gov.co/consultasWeb/faces/faces/faces/index.xhtml", "desc": "Consulta en línea de personas privadas de la libertad (INPEC)."},
+        {"nombre": "Migración Colombia - Certificados CE, PEP Tutor y PPT", "url": "https://apps.migracioncolombia.gov.co/certificadosdocs", "desc": "Solicitud y verificación de certificados de CE, PEP Tutor y PPT (documentos de extranjeros)."}
     ],
     "Financiamiento y Compensación ADRES": [
         {"nombre": "Liquidaciones y Restituciones", "url": "https://www.adres.gov.co/eps/procesos/regimen-subsidiado/liquidaciones-y-restituciones-por-afiliado", "desc": "Consulta de saldos financieros por afiliado (Régimen Subsidiado)."},
